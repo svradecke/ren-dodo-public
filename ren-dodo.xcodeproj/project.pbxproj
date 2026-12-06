@@ -1,0 +1,449 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		014AEDCDA76552DE278DC813 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7DE6373F5ED0AF4CDD0A6C27 /* Assets.xcassets */; };
+		681F80256F17FF79AD406A2D /* Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 544AF7B1A52ED8D24A0F29DE /* Helpers.swift */; };
+		715448A6B49BCC5E69736B8C /* RenameKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5756BEA58A2F937346059867 /* RenameKit */; };
+		9BE9A572BAB65F111DB3B9A9 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CFBFFC9C83280F1D5DC9D0A /* MainView.swift */; };
+		9E2FBEEA188D37EC24CA75F4 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF4441863CE7A208CA929387 /* AppModel.swift */; };
+		D584BD32BEA0D40FEB410A6C /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACF61F34B752AD0FB67BFE78 /* HelpView.swift */; };
+		DEE508FDAA89C6B99470F488 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = BD38FAA7FEC15499070FBF39 /* Sparkle */; };
+		E35B1F3E427D45934AB797D7 /* RenDodoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4526A47F16372674C91549F /* RenDodoApp.swift */; };
+		E756DC47F76D549A578660DF /* Updater.swift in Sources */ = {isa = PBXBuildFile; fileRef = B14E12E9CE802FEE3824B0D4 /* Updater.swift */; };
+		EC20AC16B7C5D9AE1401032C /* Lizenz-Sparkle.txt in Resources */ = {isa = PBXBuildFile; fileRef = 6B71236717F7EB435A374A47 /* Lizenz-Sparkle.txt */; };
+		F35A73E3E2B3ABE1C2752BE2 /* StepViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B66AB74F154F787F9EB14FC /* StepViews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3BA09D13DCF4A41C8DB05DFB /* ren-dodo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ren-dodo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		544AF7B1A52ED8D24A0F29DE /* Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helpers.swift; sourceTree = "<group>"; };
+		6B71236717F7EB435A374A47 /* Lizenz-Sparkle.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Lizenz-Sparkle.txt"; sourceTree = "<group>"; };
+		7B66AB74F154F787F9EB14FC /* StepViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepViews.swift; sourceTree = "<group>"; };
+		7CFBFFC9C83280F1D5DC9D0A /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		7DE6373F5ED0AF4CDD0A6C27 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ACF61F34B752AD0FB67BFE78 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		B14E12E9CE802FEE3824B0D4 /* Updater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Updater.swift; sourceTree = "<group>"; };
+		BF4441863CE7A208CA929387 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		D4526A47F16372674C91549F /* RenDodoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenDodoApp.swift; sourceTree = "<group>"; };
+		D8F64A47EE4FE230C5E7CDB7 /* ren-dodo */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "ren-dodo"; path = .; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B979E69893CA0769FD1FD978 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				715448A6B49BCC5E69736B8C /* RenameKit in Frameworks */,
+				DEE508FDAA89C6B99470F488 /* Sparkle in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CF089C1A41D9215D414337E /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				BF4441863CE7A208CA929387 /* AppModel.swift */,
+				544AF7B1A52ED8D24A0F29DE /* Helpers.swift */,
+				ACF61F34B752AD0FB67BFE78 /* HelpView.swift */,
+				7CFBFFC9C83280F1D5DC9D0A /* MainView.swift */,
+				D4526A47F16372674C91549F /* RenDodoApp.swift */,
+				7B66AB74F154F787F9EB14FC /* StepViews.swift */,
+				B14E12E9CE802FEE3824B0D4 /* Updater.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		366BE011D40A8CA87488C49F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3BA09D13DCF4A41C8DB05DFB /* ren-dodo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6AD207011167CCD14669EE6A = {
+			isa = PBXGroup;
+			children = (
+				8ED32CAF4F6C2D116224B34C /* App */,
+				E1B0888FC9F19A1EDAAAC2BE /* Packages */,
+				366BE011D40A8CA87488C49F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6ED52C7CE9D4D01525BA7438 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7DE6373F5ED0AF4CDD0A6C27 /* Assets.xcassets */,
+				6B71236717F7EB435A374A47 /* Lizenz-Sparkle.txt */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8ED32CAF4F6C2D116224B34C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6ED52C7CE9D4D01525BA7438 /* Resources */,
+				1CF089C1A41D9215D414337E /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		E1B0888FC9F19A1EDAAAC2BE /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D8F64A47EE4FE230C5E7CDB7 /* ren-dodo */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2ED9A2BFC88CA0EAFC488D2C /* ren-dodo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 257D4067DB87A553C88C8360 /* Build configuration list for PBXNativeTarget "ren-dodo" */;
+			buildPhases = (
+				0E81E61F33EEF9C253281AAB /* Sources */,
+				8CB3D108E61DCB8B77E8D64D /* Resources */,
+				B979E69893CA0769FD1FD978 /* Frameworks */,
+				7ACA061138C05B5AE97B705F /* Build-Nummer setzen */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ren-dodo";
+			packageProductDependencies = (
+				5756BEA58A2F937346059867 /* RenameKit */,
+				BD38FAA7FEC15499070FBF39 /* Sparkle */,
+			);
+			productName = "ren-dodo";
+			productReference = 3BA09D13DCF4A41C8DB05DFB /* ren-dodo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		693DBDAA37EFA4305B5F6B7A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2ED9A2BFC88CA0EAFC488D2C = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 784D9AD815F60DB8346269D0 /* Build configuration list for PBXProject "ren-dodo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6AD207011167CCD14669EE6A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AE4DEC97C643E633401E4EFF /* XCRemoteSwiftPackageReference "Sparkle" */,
+				6449647C007EC93F34091CEC /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 366BE011D40A8CA87488C49F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2ED9A2BFC88CA0EAFC488D2C /* ren-dodo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8CB3D108E61DCB8B77E8D64D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				014AEDCDA76552DE278DC813 /* Assets.xcassets in Resources */,
+				EC20AC16B7C5D9AE1401032C /* Lizenz-Sparkle.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		7ACA061138C05B5AE97B705F /* Build-Nummer setzen */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Build-Nummer setzen";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Scripts/set-build-number.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E81E61F33EEF9C253281AAB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9E2FBEEA188D37EC24CA75F4 /* AppModel.swift in Sources */,
+				D584BD32BEA0D40FEB410A6C /* HelpView.swift in Sources */,
+				681F80256F17FF79AD406A2D /* Helpers.swift in Sources */,
+				9BE9A572BAB65F111DB3B9A9 /* MainView.swift in Sources */,
+				E35B1F3E427D45934AB797D7 /* RenDodoApp.swift in Sources */,
+				F35A73E3E2B3ABE1C2752BE2 /* StepViews.swift in Sources */,
+				E756DC47F76D549A578660DF /* Updater.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		23A93DF5D2C659BFCF475242 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.vanradecke.ren-dodo";
+				PRODUCT_NAME = "ren-dodo";
+				SDKROOT = macosx;
+				SPARKLE_FEED_URL = "https://fu-sion.info/ren-dodo/updates/appcast.xml";
+				SPARKLE_PUBLIC_KEY = "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw=";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		735ABCB58623C4322D8D4481 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		76E19D900F8CC348C7638D44 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.vanradecke.ren-dodo";
+				PRODUCT_NAME = "ren-dodo";
+				SDKROOT = macosx;
+				SPARKLE_FEED_URL = "https://fu-sion.info/ren-dodo/updates/appcast.xml";
+				SPARKLE_PUBLIC_KEY = "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw=";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C5984C00282D6FCD8E7B74B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		257D4067DB87A553C88C8360 /* Build configuration list for PBXNativeTarget "ren-dodo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				76E19D900F8CC348C7638D44 /* Debug */,
+				23A93DF5D2C659BFCF475242 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		784D9AD815F60DB8346269D0 /* Build configuration list for PBXProject "ren-dodo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				735ABCB58623C4322D8D4481 /* Debug */,
+				C5984C00282D6FCD8E7B74B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		6449647C007EC93F34091CEC /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AE4DEC97C643E633401E4EFF /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5756BEA58A2F937346059867 /* RenameKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RenameKit;
+		};
+		BD38FAA7FEC15499070FBF39 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AE4DEC97C643E633401E4EFF /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 693DBDAA37EFA4305B5F6B7A /* Project object */;
+}

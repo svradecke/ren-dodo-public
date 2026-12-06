@@ -1,0 +1,39 @@
+# Build
+.build/
+DerivedData/
+build/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+xcuserdata/
+.swiftpm/
+*.xcarchive
+*.dSYM
+*.dSYM.zip
+*.app
+*.dmg
+*.ipa
+*.zip
+*.delta
+
+# Zähler für die Build-Nummer (Scripts/set-build-number.sh)
+.build-number
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Geheimnisse und lokale Daten – gehören nie ins Repository
+.env
+.env.*
+*.log
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# Claude Code lokal
+.claude/settings.local.json
+.claude/*.lock

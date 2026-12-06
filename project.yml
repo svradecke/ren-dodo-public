@@ -1,0 +1,85 @@
+# XcodeGen-Projektbeschreibung. Das Xcode-Projekt wird daraus erzeugt:  xcodegen generate
+name: ren-dodo
+options:
+  bundleIdPrefix: de.vanradecke
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  RenDodoKit:
+    path: .
+  # Eingebauter Updater für den Direktvertrieb (Docs/ARCHITEKTUR.md, „Aktualisierung über Sparkle“).
+  # Einziges fremdes Paket, nur am App-Ziel; RenameKit und die Tests bleiben frei davon.
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    from: "2.6.0"
+targets:
+  ren-dodo:
+    type: application
+    platform: macOS
+    sources:
+      - App/Sources
+      - App/Resources
+    dependencies:
+      - package: RenDodoKit
+        product: RenameKit
+      - package: Sparkle
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: ren-dodo
+        # Deutsch und Englisch – damit auch die Systemmenüs (Ablage, Bearbeiten …) der Sprache des Nutzers folgen.
+        CFBundleDevelopmentRegion: de
+        CFBundleLocalizations: [de, en]
+        CFBundleShortVersionString: "1.3"
+        # Platzhalter: Die echte Build-Nummer setzt Scripts/set-build-number.sh bei jedem Build (zählt um eins hoch).
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.utilities
+        NSHumanReadableCopyright: "© 2026 Stephan van Radecke"
+        # Dateien und Ordner lassen sich auf das Programmsymbol ziehen. Rang „None“: ren-dodo drängt sich im Finder
+        # nicht als Programm zum Öffnen von Dateien auf.
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Dateien und Ordner
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: None
+            LSItemContentTypes: [public.item, public.folder]
+        # Updater: Adresse der Versionsliste und öffentlicher Schlüssel, mit dem die App Updates prüft (unten gesetzt).
+        SUFeedURL: $(SPARKLE_FEED_URL)
+        SUPublicEDKey: $(SPARKLE_PUBLIC_KEY)
+    postBuildScripts:
+      - name: Build-Nummer setzen
+        script: '"${SRCROOT}/Scripts/set-build-number.sh"'
+        basedOnDependencyAnalysis: false
+        # Als Eingabe angegeben, damit das Skript sicher erst läuft, nachdem Xcode die Info.plist geschrieben hat.
+        inputFiles:
+          - $(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)
+    settings:
+      base:
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_BUNDLE_IDENTIFIER: de.vanradecke.ren-dodo
+        PRODUCT_NAME: ren-dodo
+        SWIFT_VERSION: "5.0"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        # Lokal signieren; ohne App-Sandbox, weil das Programm Dateien in beliebigen Ordnern umbenennt.
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: NO
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        # Nur Apple Silicon; Intel-Macs werden nicht unterstützt (Entscheidung vom 18.11.2026).
+        ARCHS: arm64
+        # Sparkle: Adresse der Versionsliste. Sie steckt fest in jeder ausgelieferten App – nicht mehr ändern.
+        # Ist sie leer, bleibt der Updater in der App ausgeschaltet (z. B. für eine App-Store-Fassung).
+        # Der öffentliche Schlüssel ist kein Geheimnis; der private liegt nur im Schlüsselbund (derselbe für alle Apps).
+        SPARKLE_FEED_URL: "https://fu-sion.info/ren-dodo/updates/appcast.xml"
+        SPARKLE_PUBLIC_KEY: "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw="
+schemes:
+  ren-dodo:
+    build:
+      targets:
+        ren-dodo: all
+    run:
+      config: Debug
+    archive:
+      config: Release
