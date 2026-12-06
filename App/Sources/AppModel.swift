@@ -77,6 +77,9 @@ final class AppModel {
 
     private var loadingCaptureDates = false
     private let defaults = UserDefaults.standard
+    private let backupNotice = OneTimeNotice(key: "backupHintSeen")
+    /// Hinweis „Vorher ein Backup machen“ unter dem Knopf: bis zum ersten erfolgreichen Umbenennen.
+    var showBackupHint = OneTimeNotice(key: "backupHintSeen").isPending
 
     private init() {
         if let data = defaults.data(forKey: "steps"), let saved = LossyDecoder.decode(RenameStep.self, from: data)?.items,
@@ -365,6 +368,8 @@ final class AppModel {
             selection = []
             items = []
             lastResult = done
+            backupNotice.markSeen()
+            showBackupHint = false
         } catch let error as RenameError where !error.unrestored.isEmpty {
             // Selten: Nach dem Fehler konnten nicht alle Dateien zurück. Sie sind da, aber unter einem anderen Namen.
             errorMessage = L("Das Umbenennen ist fehlgeschlagen, und nicht alle Dateien ließen sich zurückbenennen. Keine Datei ist verloren; diese liegen jetzt hier:\n\n",

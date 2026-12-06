@@ -32,3 +32,17 @@ final class ReorderTests: XCTestCase {
         XCTAssertEqual(list, ["d", "b", "c", "a"])
     }
 }
+
+final class OneTimeNoticeTests: XCTestCase {
+    func testPendingUntilSeenThenNeverAgain() {
+        let name = "ren-dodo-test-\(UUID().uuidString)"
+        let defaults = UserDefaults(suiteName: name)!
+        defer { defaults.removePersistentDomain(forName: name) }
+        let notice = OneTimeNotice(key: "backupHintSeen", defaults: defaults)
+        XCTAssertTrue(notice.isPending)
+        XCTAssertTrue(OneTimeNotice(key: "backupHintSeen", defaults: defaults).isPending, "Ansehen allein verbraucht ihn nicht")
+        notice.markSeen()
+        XCTAssertFalse(notice.isPending)
+        XCTAssertFalse(OneTimeNotice(key: "backupHintSeen", defaults: defaults).isPending, "bleibt gespeichert")
+    }
+}

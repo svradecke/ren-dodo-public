@@ -46,7 +46,7 @@ Liste, an der sie fallen gelassen werden.
 - „Letzte Umbenennung rückgängig“ (⌥⌘Z), auch mehrfach hintereinander, bis das Programm beendet wird.
 
 **Außerdem:** Vorlagen (Schritte sichern und wieder laden), die zuletzt benutzten Schritte bleiben erhalten, Hilfe im
-Programm (⌘?), Lizenzen der enthaltenen freien Software (Hilfe ▸ Lizenzen), Suche nach Updates (Menü „ren-dodo“ ▸ „Nach Updates suchen …“, Einstellungen ⌘,), Deutsch und Englisch, Version/Build/Copyright unten im Fenster und unter „Über ren-dodo“, dort und in der Hilfe auch der Hinweis auf Open Source (MIT) mit Link zum Quelltext auf GitHub.
+Programm (⌘?), Lizenzen der enthaltenen freien Software (Hilfe ▸ Lizenzen), Suche nach Updates (Menü „ren-dodo“ ▸ „Nach Updates suchen …“, Einstellungen ⌘,), Deutsch und Englisch, Version/Build/Copyright unten im Fenster und unter „Über ren-dodo“, dort und in der Hilfe auch der Hinweis auf Open Source (MIT) mit Link zum Quelltext auf GitHub; beim ersten Umbenennen einmalig der Hinweis, vorher ein Backup zu machen.
 
 **Noch nicht enthalten**: Metadaten aus Musik und Videos,
 Umbenennen nach einer Namensliste, Rückgängig nach einem Neustart.
@@ -96,7 +96,7 @@ Die Tests prüfen die Regeln (`EngineTests`) und das Umbenennen auf der Platte i
 Ordner samt Inhalt, Rückgängig. Dazu die Fehlerfälle: Abbruch an jeder
 Stelle eines gemischten Stapels (Tausch, Ringtausch, Kette, Schreibweise, Ordner), scheiterndes Zurücknehmen,
 gleiche Zielnamen auch in anderer Schreibweise, Rechtefehler mitten im Stapel, blockiertes und abgebrochenes
-„Rückgängig“ mit Fortsetzen, unlesbare Vorlagen. Stand 3.12.2026: 34 Tests, alle bestanden.
+„Rückgängig“ mit Fortsetzen, unlesbare Vorlagen. Dazu der einmalige Backup-Hinweis (`OneTimeNoticeTests`). Stand 6.12.2026: 35 Tests, alle bestanden.
 
 Die Oberfläche lässt sich ohne Bildschirmzugriff prüfen – die Debug-Version schreibt ein Bild ihres Fensters und
 beendet sich (`--demo` setzt Beispielschritte, `--pattern` ein Muster mit eigenem Datumsformat, `--move` stellt das Ziehen einer Zeile und eines Schritts nach, `--rename` benennt

@@ -202,14 +202,24 @@ struct BottomBar: View {
             if model.canUndo {
                 Button(L("Letzte Umbenennung rückgängig", "Undo Last Renaming")) { model.undoLastRename() }
             }
-            Button { model.rename() } label: {
-                Text(model.changedCount > 0 ? L("\(model.changedCount) umbenennen", "Rename \(model.changedCount)")
-                                            : L("Umbenennen", "Rename"))
-                    .frame(minWidth: 110)
+            VStack(alignment: .trailing, spacing: 4) {
+                Button { model.rename() } label: {
+                    Text(model.changedCount > 0 ? L("\(model.changedCount) umbenennen", "Rename \(model.changedCount)")
+                                                : L("Umbenennen", "Rename"))
+                        .frame(minWidth: 110)
+                }
+                .buttonStyle(.borderedProminent)
+                .controlSize(.large)
+                .disabled(!model.canRename)
+                if model.showBackupHint {
+                    Text(L("ren-dodo ändert nur Namen und kann jede Umbenennung zurücknehmen, solange es läuft. Für wichtige Ordner vorher ein Backup machen.",
+                           "ren-dodo only changes names and can undo every rename while it is running. Back up important folders first."))
+                        .font(.caption).foregroundStyle(.secondary)
+                        .multilineTextAlignment(.trailing)
+                        .fixedSize(horizontal: false, vertical: true)
+                        .frame(maxWidth: 300, alignment: .trailing)
+                }
             }
-            .buttonStyle(.borderedProminent)
-            .controlSize(.large)
-            .disabled(!model.canRename)
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 8)

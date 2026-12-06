@@ -94,7 +94,8 @@ struct HelpView: View {
                 """
                 Rot markierte Namen sind nicht möglich – etwa weil zwei Dateien gleich heißen würden oder im Ordner \
                 schon eine Datei mit dem Namen liegt. Solange es solche Einträge gibt, bleibt „Umbenennen“ gesperrt. \
-                Es wird nie eine vorhandene Datei überschrieben.
+                Es wird nie eine vorhandene Datei überschrieben. ren-dodo ändert nur Namen und kann jede Umbenennung \
+                zurücknehmen, solange es läuft. Für wichtige Ordner vorher ein Backup machen.
 
                 Geht beim Umbenennen etwas schief, stellt ren-dodo den vorherigen Zustand wieder her. Klappt auch das \
                 nicht (sehr selten, etwa wenn ein Laufwerk verschwindet), geht trotzdem keine Datei verloren: ren-dodo \
@@ -109,7 +110,8 @@ struct HelpView: View {
                 """
                 Names marked in red are not possible – for example because two files would get the same name or the \
                 folder already contains a file with that name. “Rename” stays disabled while such items exist. \
-                An existing file is never overwritten.
+                An existing file is never overwritten. ren-dodo only changes names and can undo every rename while it is \
+                running. Back up important folders first.
 
                 If something goes wrong while renaming, ren-dodo restores the previous state. If even that fails \
                 (very rare, for example when a drive disappears), no file is lost: ren-dodo shows where the affected \
