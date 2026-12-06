@@ -157,8 +157,9 @@ struct HelpView: View {
                 ren-dodo braucht einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer. Auf Macs mit \
                 Intel-Prozessor läuft es nicht.
 
-                ren-dodo ist kostenlos. Es gelten die Nutzungsbedingungen auf fu-sion.info/ren-dodo. Die Lizenzen \
-                der enthaltenen freien Software stehen im Menü „Hilfe“ unter „Lizenzen“.
+                ren-dodo ist kostenlos und Open Source (MIT-Lizenz). Den Quelltext gibt es auf GitHub: \
+                github.com/svradecke/ren-dodo-public. Es gelten die Nutzungsbedingungen auf fu-sion.info/ren-dodo. \
+                Die Lizenzen der enthaltenen freien Software stehen im Menü „Hilfe“ unter „Lizenzen“.
 
                 Hilfe und Kontakt: fu-sion.info/ren-dodo · info@fu-sion.info
                 """,
@@ -166,7 +167,8 @@ struct HelpView: View {
                 ren-dodo needs a Mac with Apple silicon (M1 or later) and macOS 14 or later. It does not run on \
                 Macs with an Intel processor.
 
-                ren-dodo is free of charge. The terms of use at fu-sion.info/ren-dodo/en apply. The licenses of \
+                ren-dodo is free of charge and open source (MIT License). The source code is on GitHub: \
+                github.com/svradecke/ren-dodo-public. The terms of use at fu-sion.info/ren-dodo/en apply. The licenses of \
                 the included free software are in the “Help” menu under “Licenses”.
 
                 Help and contact: fu-sion.info/ren-dodo/en · info@fu-sion.info

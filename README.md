@@ -1,7 +1,7 @@
 # ren-dodo
 
 Programm für macOS, das viele Dateien auf einmal umbenennt (SwiftUI). Links stehen die Schritte, rechts sofort die
-Vorschau: bisheriger und neuer Name nebeneinander. Stand: **1.3**. Download, Hilfe, Datenschutz und
+Vorschau: bisheriger und neuer Name nebeneinander. Stand: **1.3.1**. Download, Hilfe, Datenschutz und
 Nutzungsbedingungen: https://fu-sion.info/ren-dodo/ – das Programm wird kostenlos abgegeben.
 
 ## Bedienung
@@ -46,7 +46,7 @@ Liste, an der sie fallen gelassen werden.
 - „Letzte Umbenennung rückgängig“ (⌥⌘Z), auch mehrfach hintereinander, bis das Programm beendet wird.
 
 **Außerdem:** Vorlagen (Schritte sichern und wieder laden), die zuletzt benutzten Schritte bleiben erhalten, Hilfe im
-Programm (⌘?), Lizenzen der enthaltenen freien Software (Hilfe ▸ Lizenzen), Suche nach Updates (Menü „ren-dodo“ ▸ „Nach Updates suchen …“, Einstellungen ⌘,), Deutsch und Englisch, Version/Build/Copyright unten im Fenster und unter „Über ren-dodo“.
+Programm (⌘?), Lizenzen der enthaltenen freien Software (Hilfe ▸ Lizenzen), Suche nach Updates (Menü „ren-dodo“ ▸ „Nach Updates suchen …“, Einstellungen ⌘,), Deutsch und Englisch, Version/Build/Copyright unten im Fenster und unter „Über ren-dodo“, dort und in der Hilfe auch der Hinweis auf Open Source (MIT) mit Link zum Quelltext auf GitHub.
 
 **Noch nicht enthalten**: Metadaten aus Musik und Videos,
 Umbenennen nach einer Namensliste, Rückgängig nach einem Neustart.

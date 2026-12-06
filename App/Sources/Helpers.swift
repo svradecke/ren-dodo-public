@@ -37,6 +37,9 @@ enum AppInfo {
     /// Seite mit Download, Hilfe, Datenschutz und Nutzungsbedingungen.
     static var website: URL { URL(string: L("https://fu-sion.info/ren-dodo/", "https://fu-sion.info/ren-dodo/en/"))! }
 
+    /// Quelltext im öffentlichen Repository.
+    static var sourceURL: URL { URL(string: "https://github.com/svradecke/ren-dodo-public")! }
+
     /// „Über ren-dodo“: das übliche Fenster, ergänzt um den Hinweis, dass das Programm kostenlos ist.
     @MainActor static func showAbout() {
         let style = NSMutableParagraphStyle()
@@ -53,6 +56,11 @@ enum AppInfo {
         link[.link] = website
         credits.append(NSAttributedString(string: website.absoluteString.replacingOccurrences(of: "https://", with: ""),
                                           attributes: link))
+        credits.append(NSAttributedString(
+            string: L("\nren-dodo ist Open Source (MIT-Lizenz): ", "\nren-dodo is open source (MIT License): "), attributes: base))
+        var sourceLink = base
+        sourceLink[.link] = sourceURL
+        credits.append(NSAttributedString(string: L("Quelltext auf GitHub", "Source code on GitHub"), attributes: sourceLink))
         credits.append(NSAttributedString(
             string: L("\nLizenzen enthaltener Software: Menü „Hilfe“ ▸ „Lizenzen“.",
                       "\nLicenses of included software: menu “Help” ▸ “Licenses”."), attributes: base))
